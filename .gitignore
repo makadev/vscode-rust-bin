@@ -1,0 +1,39 @@
+### Rust ###
+
+# Cargo build output
+/target/
+
+# Generated docs
+/target/doc/
+
+# Compiled artifacts
+**/*.rlib
+**/*.so
+**/*.dylib
+**/*.dll
+**/*.exe
+**/*.out
+
+# Package artifacts (wasm-pack)
+/pkg/
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Backup and temp files
+*~
+*.swp
+*.rs.bk
+
+# Cargo credentials
+.cargo/credentials
+
+# Logs
+*.log
+
+# Optional: if you build docs or other artefacts to a local folder
+# docs/
